@@ -1,36 +1,69 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Tweetifi ⚡
 
-## Getting Started
+**Open-source, AI-first social media manager for X, LinkedIn, and Threads.**
 
-First, run the development server:
+Most tools make you do all the work. Tweetifi's AI manages your accounts — generates content, schedules posts, analyzes performance, and keeps you evergreen across platforms. You bring the ideas. The AI handles the rest.
+
+→ Free. Open source (MIT). Bring your own API keys.
+
+## The Core Idea
+
+Traditional scheduling tools are *tools you use*. Tweetifi is an **AI account manager** — drop in ideas, connect your accounts, and the AI:
+
+1. **Generates** platform-optimized content (a single idea → X post + LinkedIn article + Threads thread)
+2. **Schedules** at optimal times per platform
+3. **Repurposes** — turns winners into content for other platforms
+4. **Evergreens** — analyzes performance and auto-reposts refreshed versions of your best content
+5. **Fills gaps** — detects empty slots in your calendar and fills them proactively
+
+## Quick Start
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
+bun install
 bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Configure your API keys (OpenAI/Anthropic for AI, platform OAuth apps for publishing) in Settings.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Features
 
-## Learn More
+| Feature | Status |
+|---------|--------|
+| AI Content Generation | 🚧 Planned |
+| Cross-Platform Repurposing | 🚧 Planned |
+| Evergreen Scheduling Engine | 🚧 Planned |
+| Performance Analytics | 🚧 Planned |
+| X Publishing | 🚧 Planned |
+| LinkedIn Publishing | 🚧 Planned |
+| Threads Publishing | 🚧 Planned |
+| Idea Board | 🚧 Planned |
+| Tone Profiles | 🚧 Planned |
+| BYO AI Provider (OpenAI/Anthropic) | 🚧 Planned |
 
-To learn more about Next.js, take a look at the following resources:
+## Platforms
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+✅ **X / Twitter** — Short posts, threads, multimedia
+✅ **LinkedIn** — Long-form, carousels, professional tone
+✅ **Threads** — Casual, conversational, media-friendly
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Stack
 
-## Deploy on Vercel
+- **Next.js 16** (App Router) + TypeScript
+- **Tailwind CSS v4** + shadcn/ui
+- **framer-motion** + lucide-react
+- **OpenAI / Anthropic** (BYO key)
+- **Drizzle ORM** + SQLite / PostgreSQL
+- **NextAuth.js** (GitHub OAuth + Platform OAuth)
+- **Bun** (package manager)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Docs
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- [`PRD.md`](./PRD.md) — Product requirements & vision
+- [`SYSTEM-DESIGN.md`](./SYSTEM-DESIGN.md) — Architecture, schema, API routes
+- [`AGENTS.md`](./AGENTS.md) — AI agent instructions
+
+## License
+
+MIT — free as in speech and free as in beer.
